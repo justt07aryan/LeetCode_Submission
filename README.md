@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/justt07aryan/LeetCode_Submission/tree/master/0073-set-matrix-zeroes) |
 | [0204-count-primes](https://github.com/justt07aryan/LeetCode_Submission/tree/master/0204-count-primes) |
+| [1480-running-sum-of-1d-array](https://github.com/justt07aryan/LeetCode_Submission/tree/master/1480-running-sum-of-1d-array) |
 ## Math
 |  |
 | ------- |
@@ -38,4 +39,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/justt07aryan/LeetCode_Submission/tree/master/0073-set-matrix-zeroes) |
+## Prefix Sum
+|  |
+| ------- |
+| [1480-running-sum-of-1d-array](https://github.com/justt07aryan/LeetCode_Submission/tree/master/1480-running-sum-of-1d-array) |
 <!---LeetCode Topics End-->
